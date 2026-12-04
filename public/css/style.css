@@ -488,7 +488,7 @@ h1 {
 .proprietaire-livre-photo {
     display: block;
     flex: none;
-    width: 3.4em;
+    width: 48px;
     aspect-ratio: 1;
     object-fit: cover;
     border-radius: 50%;
