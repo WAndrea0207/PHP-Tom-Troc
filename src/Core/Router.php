@@ -6,6 +6,7 @@ namespace App\Core;
 
 use App\Controller\AccueilController;
 use App\Controller\LivresController;
+use App\Controller\SingleLivreController;
 
 /**
  * Routeur simple : associe le paramètre "route" de l'URL à un contrôleur.
@@ -16,6 +17,7 @@ class Router
     private array $routes = [
         'accueil' => [AccueilController::class, 'index'],
         'livres' => [LivresController::class, 'index'],
+        'single-livre' => [SingleLivreController::class, 'index'],
     ];
 
     public function dispatch(string $route): void

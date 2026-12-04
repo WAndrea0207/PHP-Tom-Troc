@@ -398,3 +398,106 @@ h1 {
     font-size: 8px;
     line-height: 12px;
 }
+
+/* ─── Détail d'un livre ─── */
+
+.single-livre {
+    background: #faf9f7;
+}
+
+.single-livre-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 6;
+    object-fit: cover;
+    object-position: center;
+}
+
+.single-livre-contenu {
+    padding: 40px 20px 80px;
+}
+
+.single-livre-titre {
+    margin: 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 36px;
+}
+
+.single-livre-auteur {
+    margin: 40px 0 0;
+    color: #a6a6a6;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.single-livre-separateur {
+    width: 8.4%;
+    margin: 36px 0 0;
+    border: 0;
+    border-top: 1px solid #a6a6a6;
+}
+
+.livre-label {
+    margin: 0;
+    color: #292929;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.64px;
+    line-height: 10px;
+}
+
+.description-livre {
+    margin-top: 31px;
+}
+
+.description-livre-texte {
+    margin-top: 16px;
+    color: #292929;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.description-livre-texte p {
+    margin: 0 0 16px;
+}
+
+.description-livre-texte p:last-child {
+    margin-bottom: 0;
+}
+
+.proprietaire-livre {
+    margin-top: 58px;
+}
+
+.proprietaire-livre-profil {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    margin-top: 16px;
+    padding: 6px 17px 6px 6px;
+    border-radius: 114px;
+    background: #fff;
+    color: #292929;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.proprietaire-livre-photo {
+    display: block;
+    flex: none;
+    width: 3.4em;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.single-livre-bouton {
+    width: 100%;
+    margin-top: 40px;
+    border: 0;
+    font-family: inherit;
+    cursor: pointer;
+}
