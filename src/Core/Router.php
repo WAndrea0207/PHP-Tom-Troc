@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace App\Core;
 
 use App\Controller\AccueilController;
+use App\Controller\ConnexionController;
+use App\Controller\InscriptionController;
 use App\Controller\LivresController;
 use App\Controller\SingleLivreController;
 
@@ -16,6 +18,8 @@ class Router
     /** @var array<string, array{0: class-string, 1: string}> */
     private array $routes = [
         'accueil' => [AccueilController::class, 'index'],
+        'inscription' => [InscriptionController::class, 'index'],
+        'connexion' => [ConnexionController::class, 'index'],
         'livres' => [LivresController::class, 'index'],
         'single-livre' => [SingleLivreController::class, 'index'],
     ];
