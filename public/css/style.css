@@ -877,3 +877,133 @@ h1 {
 .livre-carte-public .livre-carte-entete h2 {
     margin-top: 23px;
 }
+
+/* ─── Édition d'un livre ─── */
+
+.edition-page {
+    padding-top: 54px;
+    padding-bottom: 80px;
+    background: #faf9f7;
+}
+
+.edition-retour {
+    display: block;
+    margin: 0 20px;
+    color: #a6a6a6;
+    font-size: 14px;
+    line-height: 17px;
+    text-decoration: none;
+}
+
+.edition-titre {
+    margin: 7px 20px 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 40px;
+}
+
+.edition-carte {
+    margin-top: 35px;
+    padding: 42px 20px 47px;
+    border-radius: 20px;
+    background: #fff;
+}
+
+.edition-photo label,
+.edition-form > label {
+    display: block;
+    color: #a6a6a6;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.edition-photo img {
+    display: block;
+    width: 100%;
+    margin-top: 1px;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.edition-photo a {
+    display: block;
+    margin-top: 24px;
+    color: #292929;
+    font-size: 14px;
+    line-height: 19px;
+    text-align: right;
+    text-decoration: underline;
+}
+
+.edition-form {
+    margin-top: 34px;
+}
+
+.edition-form input,
+.edition-form textarea,
+.edition-select select {
+    display: block;
+    width: 100%;
+    border: 1px solid #f0f0f0;
+    border-radius: 6px;
+    background: #edf2f6;
+    color: #292929;
+    font: 400 14px/17px Inter, Arial, sans-serif;
+}
+
+.edition-form input {
+    height: 50px;
+    margin-top: 10px;
+    padding: 14px 12px;
+}
+
+.edition-form > label:not(:first-child) {
+    margin-top: 32px;
+}
+
+.edition-form textarea {
+    height: 433px;
+    margin-top: 10px;
+    padding: 14px 12px;
+    line-height: 17px;
+    resize: none;
+}
+
+.edition-select {
+    position: relative;
+    display: block;
+    margin-top: 10px;
+}
+
+.edition-select select {
+    height: 50px;
+    padding: 14px 38px 14px 12px;
+    appearance: none;
+}
+
+.edition-select::after {
+    position: absolute;
+    top: 21px;
+    right: 12px;
+    width: 8px;
+    height: 8px;
+    border-right: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+    transform: rotate(45deg);
+    content: '';
+    pointer-events: none;
+}
+
+.edition-bouton {
+    width: 100%;
+    margin-top: 44px;
+    border: 0;
+    cursor: pointer;
+}
+
+.edition-bouton:hover {
+    border: 1px solid #00ac66;
+    background: #f5f3ef;
+    color: #00ac66;
+}

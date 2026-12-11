@@ -43,7 +43,7 @@
                     </div>
                 </div>
                 <p class="livre-carte-description">J'ai récemment plongé dans les pages de 'The Kinfolk Table' et j'ai été enchanté par cette œuv...</p>
-                <div class="livre-actions"><a href="#">Éditer</a><a href="#">Supprimer</a></div>
+                <div class="livre-actions"><a href="?route=edition-livre">Éditer</a><a href="#">Supprimer</a></div>
             </article>
         <?php endfor; ?>
     </section>

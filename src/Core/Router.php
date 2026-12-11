@@ -11,6 +11,7 @@ use App\Controller\LivresController;
 use App\Controller\SingleLivreController;
 use App\Controller\MonCompteController;
 use App\Controller\ComptePublicController;
+use App\Controller\EditionLivreController;
 
 /**
  * Routeur simple : associe le paramètre "route" de l'URL à un contrôleur.
@@ -26,6 +27,7 @@ class Router
         'single-livre' => [SingleLivreController::class, 'index'],
         'mon-compte' => [MonCompteController::class, 'index'],
         'compte-public' => [ComptePublicController::class, 'index'],
+        'edition-livre' => [EditionLivreController::class, 'index'],
     ];
 
     public function dispatch(string $route): void
