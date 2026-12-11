@@ -571,3 +571,309 @@ h1 {
     object-fit: cover;
     object-position: center;
 }
+
+/* ─── Comptes ─── */
+
+.compte-page {
+    padding-bottom: 62px;
+    background: #faf9f7;
+}
+
+.mon-compte {
+    padding-top: 78px;
+}
+
+.compte-public {
+    padding-bottom: 43px;
+    padding-top: 73px;
+}
+
+.compte-titre {
+    margin: 0 20px;
+}
+
+.profil-card,
+.infos-compte,
+.livre-carte {
+    background: #fff;
+    border-radius: 20px;
+}
+
+.profil-card {
+    margin: 40px 20px 0;
+    text-align: center;
+}
+
+.profil-card-compte {
+    padding: 48px 20px 36px;
+}
+
+.profil-card-public {
+    margin: 0 22px;
+    padding: 48px 20px 56px;
+}
+
+.profil-contenu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profil-photo {
+    display: block;
+    width: 135px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profil-identite h1,
+.profil-identite h2 {
+    margin: 0;
+    color: #292929;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+}
+
+.profil-identite p {
+    margin: 11px 0 0;
+    color: #a6a6a6;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.profil-modifier {
+    margin-top: 5px;
+    color: #a6a6a6;
+    font-size: 14px;
+    line-height: 17px;
+    text-decoration: underline;
+}
+
+.profil-livres {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+    color: #292929;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.profil-livres span {
+    margin-top: 1px;
+}
+
+.profil-type {
+    margin-top: 21px;
+    color: #292929;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.64px;
+    line-height: 10px;
+}
+
+.profil-livres-icone {
+    position: relative;
+    display: block;
+    width: 10px;
+    height: 14px;
+    border: 1px solid #292929;
+    border-radius: 1px;
+}
+
+.profil-livres-icone::after {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    bottom: 2px;
+    left: 2px;
+    border-left: 1px solid #292929;
+    content: '';
+}
+
+.profil-bouton {
+    width: 215px;
+    margin: 45px auto 0;
+    padding: 21px 10px;
+    border: 1px solid #00ac66;
+    background: #f5f3ef;
+    color: #00ac66;
+    cursor: pointer;
+}
+
+.profil-separateur {
+    width: 242px;
+    border-top: 1px solid #f5f3ef;
+}
+
+.profil-card-compte .profil-separateur {
+    margin: 48px auto 0;
+}
+
+.profil-card-public .profil-separateur {
+    margin: 70px auto 0;
+}
+
+.profil-card-compte .profil-identite,
+.profil-card-public .profil-identite {
+    margin-top: 47px;
+}
+
+.infos-compte {
+    margin: 32px 20px 0 22px;
+    padding: 40px 32px 48px;
+}
+
+.infos-compte h2 {
+    margin: 0;
+    color: #292929;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19px;
+}
+
+.infos-compte form {
+    margin-top: 22px;
+}
+
+.infos-compte label {
+    display: block;
+    color: #a6a6a6;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.infos-compte label + label {
+    margin-top: 32px;
+}
+
+.infos-compte input {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px 12px;
+    border: 1px solid #f0f0f0;
+    border-radius: 6px;
+    background: #edf2f6;
+    color: #292929;
+    font: 400 14px/20px Inter, Arial, sans-serif;
+}
+
+.infos-bouton {
+    width: 100%;
+    margin-top: 32px;
+    padding: 21px 10px;
+    border: 1px solid #00ac66;
+    background: #f5f3ef;
+    color: #00ac66;
+    cursor: pointer;
+}
+
+.profil-bouton:hover,
+.infos-bouton:hover {
+    background: #00ac66;
+    color: #fff;
+}
+
+.compte-livres {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 32px 20px 0 22px;
+}
+
+.livre-carte {
+    padding: 52px 56px 60px;
+    border-radius: 20px;
+    border: 1px solid #f5f3ef;
+}
+
+.livre-carte-entete {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.livre-carte-entete img {
+    display: block;
+    flex: none;
+    width: 79px;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.livre-carte-entete h2,
+.livre-carte-entete p,
+.livre-carte-description {
+    color: #292929;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.livre-carte-description {
+    font-style: italic;
+}
+
+.livre-carte-entete h2 {
+    margin: 0;
+    font-weight: 400;
+}
+
+.livre-carte-entete p {
+    margin: 0;
+}
+
+.livre-carte-description {
+    margin: 21px 0 0;
+    max-height: 51px;
+    overflow: hidden;
+}
+
+.livre-disponibilite {
+    display: block;
+    width: fit-content;
+    margin: 16px 0 0;
+    padding: 3px 11px;
+    border-radius: 24px;
+    background: #6dc5a1;
+    color: #fff;
+    font-size: 8px;
+    line-height: 12px;
+}
+
+.livre-disponibilite-indisponible {
+    background: #c56d6d;
+}
+
+.livre-actions {
+    display: flex;
+    justify-content: center;
+    gap: 43px;
+    margin-top: 43px;
+}
+
+.livre-actions a {
+    color: #292929;
+    font-size: 14px;
+    line-height: 19px;
+    text-decoration: underline;
+}
+
+.livre-actions a:last-child {
+    color: #cb2d2d;
+}
+
+.compte-public .compte-livres {
+    margin-top: 32px;
+}
+
+.livre-carte-public {
+    padding-bottom: 46px;
+}
+
+.livre-carte-public .livre-carte-entete h2 {
+    margin-top: 23px;
+}
