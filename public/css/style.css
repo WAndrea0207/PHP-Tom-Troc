@@ -32,18 +32,13 @@ body {
 
 .burger {
     display: flex;
-    flex-direction: column;
-    gap: 4.5px;
     padding: 0;
     border: 0;
     background: none;
 }
 
-.burger span {
+.burger-icone {
     display: block;
-    width: 22px;
-    height: 2px;
-    background: #a6a6a6;
 }
 
 /* ─── Hero ─── */

@@ -15,9 +15,7 @@
         <img class="logo" src="img/logo.svg" alt="Tom Troc">
     </a>
     <button class="burger" type="button" aria-label="Ouvrir le menu">
-        <span></span>
-        <span></span>
-        <span></span>
+        <img class="burger-icone" src="img/burger.svg" alt="">
     </button>
 </header>
 <main>
