@@ -6,6 +6,7 @@ namespace App\Core;
 
 use App\Controller\AccueilController;
 use App\Controller\ConnexionController;
+use App\Controller\DeconnexionController;
 use App\Controller\InscriptionController;
 use App\Controller\LivresController;
 use App\Controller\SingleLivreController;
@@ -25,6 +26,7 @@ class Router
         'accueil' => [AccueilController::class, 'index'],
         'inscription' => [InscriptionController::class, 'index'],
         'connexion' => [ConnexionController::class, 'index'],
+        'deconnexion' => [DeconnexionController::class, 'index'],
         'livres' => [LivresController::class, 'index'],
         'single-livre' => [SingleLivreController::class, 'index'],
         'mon-compte' => [MonCompteController::class, 'index'],
@@ -34,11 +36,24 @@ class Router
         'conversation' => [ConversationController::class, 'index'],
     ];
 
+    /** Pages réservées aux utilisateurs connectés. */
+    private array $pagesProtegees = [
+        'mon-compte',
+        'edition-livre',
+        'messagerie',
+        'conversation',
+    ];
+
     public function dispatch(string $route): void
     {
         if (!array_key_exists($route, $this->routes)) {
             $this->notFound();
             return;
+        }
+
+        if (in_array($route, $this->pagesProtegees, true) && !isset($_SESSION['utilisateur_id'])) {
+            header('Location: ?route=connexion');
+            exit;
         }
 
         [$controllerClass, $method] = $this->routes[$route];

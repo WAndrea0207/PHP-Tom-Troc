@@ -14,8 +14,19 @@
     <a href="?route=accueil">
         <img class="logo" src="img/logo.svg" alt="Tom Troc">
     </a>
-    <button class="burger" type="button" aria-label="Ouvrir le menu">
-        <img class="burger-icone" src="img/burger.svg" alt="">
-    </button>
+    <details class="menu">
+        <summary class="burger" aria-label="Ouvrir le menu">
+            <img class="burger-icone" src="img/burger.svg" alt="">
+        </summary>
+        <nav class="menu-deroulant">
+            <?php if (isset($_SESSION['utilisateur_id'])): ?>
+                <a href="?route=mon-compte">Mon compte</a>
+                <a href="?route=deconnexion">Déconnexion</a>
+                <a href="?route=messagerie">Messagerie</a>
+            <?php else: ?>
+                <a href="?route=connexion">Connexion</a>
+            <?php endif; ?>
+        </nav>
+    </details>
 </header>
 <main>
