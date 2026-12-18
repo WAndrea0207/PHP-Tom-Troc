@@ -14,6 +14,8 @@ spl_autoload_register(static function (string $class): void {
     }
 });
 
+session_start();
+
 use App\Core\Router;
 
 $router = new Router();

@@ -500,7 +500,7 @@ h1 {
 /* ─── Inscription et connexion ─── */
 
 .authentification {
-    padding: 72px 20px 103px;
+    padding: 78px 20px 100px;
     background: #faf9f7;
 }
 
@@ -520,13 +520,13 @@ h1 {
 }
 
 .authentification-champ + .authentification-champ {
-    margin-top: 30px;
+    margin-top: 32px;
 }
 
 .authentification-champ input {
     display: block;
     width: 100%;
-    margin-top: 12px;
+    margin-top: 10px;
     padding: 14px 12px;
     border: 1px solid #f0f0f0;
     border-radius: 6px;
@@ -557,6 +557,13 @@ h1 {
 
 .authentification-lien .authentification-lien-souligne {
     text-decoration: underline;
+}
+
+.authentification-erreur {
+    margin: 0 0 20px;
+    color: #cb2d2d;
+    font-size: 14px;
+    line-height: 17px;
 }
 
 .authentification-photo img {
